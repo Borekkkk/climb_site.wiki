@@ -6,10 +6,10 @@ Welcome to the climb_site wiki!
 
 Pour lancer le site:
 
-`
-cd mysite
 
-python manage.py runserver
-`
+`cd mysite`
+
+`python manage.py runserver`
+
 
 Puis dans un navigateur : http://127.0.0.1:8000/polls
